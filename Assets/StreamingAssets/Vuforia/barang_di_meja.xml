@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="kaleng" size="10.000000 19.016394" />
+    <ImageTarget name="botol" size="10.000000 29.906542" />
+    <ImageTarget name="aki" size="10.000000 6.418967" />
+  </Tracking>
+</QCARConfig>
